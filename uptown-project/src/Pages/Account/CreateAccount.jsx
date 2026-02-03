@@ -35,7 +35,7 @@ const CreateAccount = () => {
 
 
     return (
-        <div className='backg h-[633px]'>
+        <div className='back h-screen'>
             
             <div className="py-[30px]">
         <h1 className="text-4xl text-yellow-500 font-bold text-center mb-[5px]">Create Account</h1>      
@@ -129,7 +129,7 @@ const CreateAccount = () => {
     <span className="text-sm font-bold text-gray-200">Have an account?</span>
     <Link
       to="/Login" 
-      className="ml-2 text-sm font-bold text-amber-400 hover:text-amber-300"
+      className="ml-2 text-sm font-bold text-amber-400 hover:text-amber-300 underline"
     >
       Login
     </Link>
